@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NER - интеллектуальная система анализа текста</title>
+  <meta name="description" content="NER помогает быстро находить в тексте факты, важные элементы и эмоциональную окраску - без ручной рутины и потери деталей.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#hero" aria-label="NER">
+      <span class="brand__mark"></span>
+      <span class="brand__text">NER</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav">
+      <a href="#problem">Проблема</a>
+      <a href="#solution">Решение</a>
+      <a href="#process">Как это работает</a>
+      <a href="#speed">Точность и скорость</a>
+      <a href="#tool">Инструмент</a>
+      <a href="#use-cases">Где полезно</a>
+      <a href="#tech">Технология</a>
+      <a href="#future">Будущее</a>
+      <a href="#contact" class="main-nav__cta">Связаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero" id="hero">
+      <div class="section__inner hero__inner hero__inner--image-first">
+        <div class="hero__copy">
+          <div class="eyebrow">Интеллектуальная система анализа текста</div>
+          <h1 class="sr-only">NER</h1>
+          <p class="hero__lead hero__lead--compact">
+            Выявляет факты, важные элементы и эмоциональную оценку текста.
+          </p>
+          <p class="hero__sublead">
+            Подходит для аналитики, медиа, исследований, мониторинга отзывов, документов и любых задач, где нужно быстро понять большой массив текста.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#problem">Click to start</a>
+            <a class="btn btn--ghost" href="#process">Как это работает</a>
+          </div>
+
+          <div class="hero__chips">
+            <span class="chip">NER</span>
+            <span class="chip">Факты и сущности</span>
+            <span class="chip">Тональность текста</span>
+            <span class="chip">Русский язык</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-orb hero-orb--one"></div>
+          <div class="hero-orb hero-orb--two"></div>
+          <div class="hero-grid"></div>
+          <div class="media-card media-card--hero float-card">
+            <img src="assets/hero-ner.jpg" alt="Liquid glass NER">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--problem-centered" id="problem">
+      <div class="section__inner">
+        <div class="section-heading section-heading--center section-heading--narrow">
+          <div class="eyebrow">Проблема анализа больших текстов</div>
+          <h2>Когда текста слишком много...</h2>
+          <p>
+            В длинных текстах легко потерять важную деталь, потратить слишком много времени на чтение и в итоге получить только общее впечатление. Чем больше объем, тем выше риск пропустить то, что действительно важно.
+          </p>
+        </div>
+
+        <div class="problem-stage">
+          <div class="media-card media-card--problem media-card--problem-large">
+            <img src="assets/problem-flow.jpg" alt="Абстрактный поток жидкого стекла и фрагменты текста">
+          </div>
+
+          <div class="card-grid card-grid--small problem-cards-center">
+            <article class="glass-card">
+              <h3>Долго</h3>
+              <p>Даже небольшой массив текста требует много времени, если разбирать его вручную.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Легко упустить важное</h3>
+              <p>Имена, факты, оценки, скрытые связи и контекст нередко остаются незамеченными.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Высокая нагрузка</h3>
+              <p>Ручной анализ быстро утомляет и делает результат менее стабильным.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--split" id="solution">
+      <div class="section__inner split split--reverse">
+        <div class="visual visual--solution">
+          <div class="media-card media-card--panel media-card--tilt">
+            <img src="assets/entities-panel.jpg" alt="Экран с выделенными сущностями и эмоциональной оценкой">
+          </div>
+        </div>
+
+        <div class="copy">
+          <div class="eyebrow">Решение</div>
+          <h2>Наглядность.</h2>
+          <p>
+            NER автоматически выделяет из текста то, что важно для анализа: именованные сущности, значимые факты и эмоциональный фон. Вместо долгого ручного разбора пользователь сразу получает понятный и аккуратный результат.
+          </p>
+
+          <div class="stack">
+            <article class="feature-card">
+              <h3>Именованные сущности</h3>
+              <p>Люди, компании, города, документы, даты и другие ключевые объекты выделяются автоматически.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Факты и важные элементы</h3>
+              <p>Система помогает быстро увидеть, о чем текст, какие события в нем происходят и что заслуживает внимания.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Эмоциональная оценка</h3>
+              <p>Текст получает понятную интерпретацию по тону: позитивный, нейтральный или негативный.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section__inner">
+        <div class="section-heading section-heading--center">
+          <div class="eyebrow">Как это работает</div>
+          <h2>Три шага до результата.</h2>
+        </div>
+
+        <div class="process-art media-card media-card--strip media-card--strip-large">
+          <img src="assets/glass-figures.jpg" alt="Стеклянные 3D формы: сфера, куб и кристалл">
+        </div>
+
+        <div class="process-line" aria-hidden="true"></div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-card__number">01</div>
+            <h3>Загрузка</h3>
+            <p>Пользователь добавляет текст через веб-интерфейс, API или другой удобный канал.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-card__number">02</div>
+            <h3>Обработка</h3>
+            <p>Модель анализирует текст, определяет сущности, выделяет важные элементы и оценивает тональность.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-card__number">03</div>
+            <h3>Результат</h3>
+            <p>На выходе пользователь получает структурированную картину, пригодную для чтения, аналитики и принятия решений.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--split" id="speed">
+      <div class="section__inner split split--media-tight">
+        <div class="copy">
+          <div class="eyebrow">Точность и скорость</div>
+          <h2>Быстрее пули</h2>
+          <p>
+            NER помогает не просто сэкономить время, а сохранить качество анализа. Система быстро выделяет ключевые элементы и не сводит результат к слишком общим выводам.
+          </p>
+
+          <div class="card-grid card-grid--small card-grid--compact">
+            <article class="glass-card glass-card--icon">
+              <span class="mini-icon mini-icon--drop"></span>
+              <div>
+                <h3>Мгновенный результат</h3>
+                <p>Там, где ручной разбор занимает минуты или часы, система отвечает почти сразу.</p>
+              </div>
+            </article>
+            <article class="glass-card glass-card--icon">
+              <span class="mini-icon mini-icon--ring"></span>
+              <div>
+                <h3>Глубже, чем беглое чтение</h3>
+                <p>Выделяются и общий смысл, и конкретные значимые детали, которые часто теряются вручную.</p>
+              </div>
+            </article>
+            <article class="glass-card glass-card--icon">
+              <span class="mini-icon mini-icon--peak"></span>
+              <div>
+                <h3>Меньше ручной нагрузки</h3>
+                <p>Пользователь может сосредоточиться на выводах и решениях, а не на механическом просмотре текста.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="visual visual--speed">
+          <div class="media-card media-card--tall media-card--ribbon media-card--ribbon-compact">
+            <img src="assets/glass-ribbon-2.jpg" alt="3D форма из жидкого стекла с неоновыми линиями">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tool">
+      <div class="section__inner">
+        <div class="section-heading section-heading--center">
+          <div class="eyebrow">Адаптивный и готовый инструмент</div>
+          <h2>Адаптация под ваши желания</h2>
+        </div>
+
+        <div class="tool-hero media-card media-card--tool media-card--tool-wide">
+          <img src="assets/tool-monitors.jpg" alt="Стеклянные панели интерфейса веб-портала, API и бота">
+        </div>
+
+        <div class="tool-grid">
+          <article class="tool-card">
+            <div class="tool-card__screen tool-card__screen--portal"></div>
+            <h3>Веб-портал</h3>
+            <p>Запуск через браузер без установки. Удобно для демонстрации, пилотных запусков и ежедневной работы.</p>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card__screen tool-card__screen--api"></div>
+            <h3>API-интеграция</h3>
+            <p>Подходит для подключения к внутренним системам, продуктам и аналитическим сценариям клиента.</p>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card__screen tool-card__screen--bot"></div>
+            <h3>Быстрые форматы запуска</h3>
+            <p>Сервис можно адаптировать под удобный формат первичного внедрения и повседневной работы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--uses" id="use-cases">
+      <div class="section__inner">
+        <div class="use-backdrop" aria-hidden="true">
+          <img src="assets/use-bg.jpg" alt="">
+        </div>
+
+        <div class="section-heading">
+          <div class="eyebrow">NER - там, где важен смысл</div>
+          <h2>Полезен там, где текстов много, а времени мало.</h2>
+        </div>
+
+        <div class="use-grid">
+          <article class="use-card use-card--teal">
+            <h3>Бизнес и аналитика</h3>
+            <p>Мониторинг обратной связи, анализ отзывов, клиентских сообщений, внутренних отчетов и больших массивов документов.</p>
+          </article>
+          <article class="use-card use-card--pink">
+            <h3>Медиа и безопасность</h3>
+            <p>Отслеживание инфоповодов, оценка тона публикаций, поиск чувствительных тем и значимых упоминаний.</p>
+          </article>
+          <article class="use-card use-card--violet">
+            <h3>HR и рекрутинг</h3>
+            <p>Работа с анкетами, откликами, резюме и корпоративными текстами, где важно быстро выделить главное.</p>
+          </article>
+          <article class="use-card use-card--blue">
+            <h3>Исследования и право</h3>
+            <p>Анализ научных, юридических и исследовательских материалов, где важны факты, терминология и контекст.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--split" id="tech">
+      <div class="section__inner split split--reverse split--media-tight">
+        <div class="visual visual--tech">
+          <div class="media-card media-card--orb media-card--tech-figures">
+            <img src="assets/tech-figures.jpg" alt="Абстрактные стеклянные элементы в неоновом стиле">
+          </div>
+        </div>
+
+        <div class="copy">
+          <div class="eyebrow">Технология со смыслом</div>
+          <h2>Работает на результат, а не картинку</h2>
+          <p>
+            Внутри - интеллектуальная обработка текста. Снаружи - простой инструмент, который можно объяснить человеку без технической подготовки. Система создана так, чтобы быть полезной в реальных задачах, а не только хорошо выглядеть в описании.
+          </p>
+
+          <div class="stack">
+            <article class="feature-card">
+              <h3>Глубокая архитектура</h3>
+              <p>Подходит для сценариев, где нужно учитывать особенности русского языка и контекст текста.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Гибкая настройка</h3>
+              <p>Сервис можно адаптировать под задачу клиента: от базового анализа до более специализированных кейсов.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Практическая ценность</h3>
+              <p>Главная цель - сократить путь от текста к решению и сделать анализ действительно удобным.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="future">
+      <div class="section__inner">
+        <div class="section-heading section-heading--center">
+          <div class="eyebrow">Мы в будущем</div>
+          <h2>Развитие и масштабирование</h2>
+        </div>
+
+        <div class="future-art media-card media-card--future media-card--timeline">
+          <img src="assets/timeline.png" alt="Таймлайн развития проекта">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="section__inner contact">
+        <div class="contact__copy">
+          <div class="eyebrow">Связаться с нами</div>
+          <h2>Обсудим, как NER поможет именно вам</h2>
+          <p>
+            Оставьте контакт - и мы покажем, как система может упростить работу с вашими текстами, документами, отзывами или аналитическими материалами.
+          </p>
+
+          <div class="contact__cards">
+            <a class="contact-chip" href="mailto:hello@ner-project.ru">polina.lish@mail.ru</a>
+            <a class="contact-chip" href="https://t.me/" target="_blank" rel="noreferrer noopener">@dddlubbb</a>
+            <a class="contact-chip" href="tel:+70000000000">+7 (916) 036-82-25</a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label>
+            <span>Ваше имя</span>
+            <input type="text" name="name" placeholder="Например, Анна">
+          </label>
+          <label>
+            <span>Ваш email</span>
+            <input type="email" name="email" placeholder="name@company.ru">
+          </label>
+          <label>
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__">
+          </label>
+          <label>
+            <span>Коротко о задаче</span>
+            <textarea name="message" rows="4" placeholder="Какие тексты вы хотите анализировать?"></textarea>
+          </label>
+          <button class="btn btn--primary btn--wide" type="submit">Отправить запрос</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="scroll-top" href="#top" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
